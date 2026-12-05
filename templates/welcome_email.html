@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome to Google Workspace</title>
+</head>
+<body style="margin:0; padding:0; background-color:#f4f6f8; font-family:Arial, Helvetica, sans-serif; color:#1f2937;">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#f4f6f8; padding:24px 12px;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="600" cellspacing="0" cellpadding="0" border="0" style="max-width:600px; width:100%; background-color:#ffffff; border-radius:8px; overflow:hidden; border:1px solid #e5e7eb;">
+          
+          <!-- Header -->
+          <tr>
+            <td style="background-color:#1e3a8a; padding:24px 32px; text-align:left;">
+              <h1 style="margin:0; font-size:22px; line-height:1.3; color:#ffffff; font-weight:700;">
+                Welcome to the Team
+              </h1>
+              <p style="margin:6px 0 0 0; font-size:14px; color:#dbeafe;">
+                Your new Google Workspace account is ready
+              </p>
+            </td>
+          </tr>
+
+          <!-- Body -->
+          <tr>
+            <td style="padding:28px 32px;">
+              <p style="margin:0 0 16px 0; font-size:15px; line-height:1.6;">
+                Hi {{FIRST_NAME}},
+              </p>
+              <p style="margin:0 0 20px 0; font-size:15px; line-height:1.6;">
+                Your official Google Workspace account has been created. Use the temporary credentials below to sign in for the first time.
+              </p>
+
+              <!-- Credentials Box -->
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:6px; margin-bottom:24px;">
+                <tr>
+                  <td style="padding:16px 20px;">
+                    <p style="margin:0 0 10px 0; font-size:13px; text-transform:uppercase; letter-spacing:0.5px; color:#6b7280; font-weight:700;">
+                      Account Credentials
+                    </p>
+                    <p style="margin:0 0 8px 0; font-size:15px; line-height:1.5;">
+                      <strong>Workspace Email:</strong><br />
+                      <span style="font-family:'Courier New', Courier, monospace; color:#111827;">{{EMAIL}}</span>
+                    </p>
+                    <p style="margin:0; font-size:15px; line-height:1.5;">
+                      <strong>Temporary Password:</strong><br />
+                      <span style="font-family:'Courier New', Courier, monospace; color:#111827;">{{PASSWORD}}</span>
+                    </p>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- CTA Button -->
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin:0 0 24px 0;">
+                <tr>
+                  <td align="center" style="border-radius:6px; background-color:#2563eb;">
+                    <a href="https://accounts.google.com/AccountChooser?Email={{EMAIL}}&continue=https://mail.google.com/"
+                       target="_blank"
+                       style="display:inline-block; padding:12px 24px; font-size:15px; font-weight:700; color:#ffffff; text-decoration:none; border-radius:6px;">
+                      Sign In to Your Account
+                    </a>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- First Login Steps -->
+              <p style="margin:0 0 8px 0; font-size:15px; font-weight:700; color:#111827;">
+                First-time sign-in steps:
+              </p>
+              <ol style="margin:0 0 20px 0; padding-left:20px; font-size:14px; line-height:1.7; color:#374151;">
+                <li>Click the <strong>Sign In to Your Account</strong> button above (or open an incognito window to avoid personal Gmail conflicts).</li>
+                <li>Enter your new Workspace email and temporary password.</li>
+                <li>Follow the prompt to create your own permanent password.</li>
+                <li>Complete any 2-Step Verification (2SV) setup if prompted.</li>
+              </ol>
+
+              <p style="margin:0; font-size:14px; line-height:1.6; color:#4b5563;">
+                If you run into any issues signing in, simply reply to this email and our IT Support team will help you get started.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="background-color:#f9fafb; padding:16px 32px; border-top:1px solid #e5e7eb; font-size:12px; line-height:1.5; color:#6b7280;">
+              Sent by IT Support &bull; Please do not share your password with anyone.
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

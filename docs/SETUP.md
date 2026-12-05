@@ -169,10 +169,10 @@ Edit `myorg.json` with your tenant details:
 
 | Key | Example | Description |
 |---|---|---|
-| `org_name` | `"Take Trips MES"` | Display name used in console logs and default email subject |
-| `domain` | `"taketripsmes.org"` | Must match `gam info domain` exactly |
-| `shared_email` | `"itsupport@taketripsmes.org"` | Shared IT mailbox or Google Group |
-| `fallback_admin_email` | `"admin@taketripsmes.org"` | Licensed admin account used to send when `shared_email` is a Group |
+| `org_name` | `"Example Organization"` | Display name used in console logs and default email subject |
+| `domain` | `"example.org"` | Must match `gam info domain` exactly |
+| `shared_email` | `"itsupport@example.org"` | Shared IT mailbox or Google Group |
+| `fallback_admin_email` | `"admin@example.org"` | Licensed admin account used to send when `shared_email` is a Group |
 | `email_subject` | `"Welcome - Login Instructions"` | Welcome email subject line |
 | `template_file` | `"templates/welcome_email.html"` | Path to your HTML email template |
 | `log_file` | `"onboarding.log"` | Local audit log file path |

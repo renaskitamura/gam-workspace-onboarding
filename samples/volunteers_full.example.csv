@@ -1,0 +1,3 @@
+FirstName,LastName,PersonalEmail,OrgUnit,Groups,SecondaryEmail,Phone,Address,JobTitle,Department
+Jane,Doe,jane.doe@gmail.com,/Volunteers,general@yourdomain.org;it@yourdomain.org,,+15145550199,"123 Main St, Montreal, QC",IT Volunteer,Operations
+Jean-Luc,O'Connor,jloconnor@outlook.com,/,general@yourdomain.org,backup.jl@proton.me,+15145550144,,Coordinator,Programs

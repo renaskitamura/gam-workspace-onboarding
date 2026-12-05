@@ -1,0 +1,14 @@
+{
+  "org_name": "Example Nonprofit",
+  "domain": "example.org",
+  "shared_email": "itsupport@example.org",
+  "fallback_admin_email": "admin@example.org",
+  "email_subject": "Welcome to Example Nonprofit - Login Instructions",
+  "template_file": "templates/welcome_email.html",
+  "log_file": "onboarding.log",
+  "required_columns": ["FirstName", "LastName", "PersonalEmail"],
+  "default_ou": "/Volunteers",
+  "use_personal_as_recovery": true,
+  "it_notify_mode": "bcc",
+  "skip_existing_users": true
+}
